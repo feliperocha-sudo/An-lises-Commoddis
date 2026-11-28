@@ -1,1 +1,1 @@
-window.INICIO_VALE = {"data_precos": "26/11/2026", "ver": "BARATA", "preco": 10.22, "preco_rs": 58.73, "minerio": 90.64, "corte": 130.0};
+window.INICIO_VALE = {"data_precos": "27/11/2026", "ver": "BARATA", "preco": 10.32, "preco_rs": 57.19, "minerio": 90.69, "corte": 130.0};
