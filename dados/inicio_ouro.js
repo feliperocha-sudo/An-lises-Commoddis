@@ -1,1 +1,1 @@
-window.INICIO_OURO = {"data_precos": "23/12/2026", "ver": "NEUTRO", "ouro": 3635.6, "termo": 68.9, "aviso": 85.0, "esticado": false};
+window.INICIO_OURO = {"data_precos": "24/12/2026", "ver": "NEUTRO", "ouro": 3646.7, "termo": 68.8, "aviso": 85.0, "esticado": false};
